@@ -1,0 +1,12 @@
+<fetch version="1.0" output-format="xml-platform" mapping="logical" distinct="false">
+  <entity name="annotation">
+    <attribute name="subject" />
+    <attribute name="notetext" />
+    <attribute name="filename" />
+    <attribute name="annotationid" />
+    <order attribute="subject" descending="false" />
+    <filter type="and">
+      <condition attribute="annotationid" operator="eq" />
+    </filter>
+  </entity>
+</fetch>
