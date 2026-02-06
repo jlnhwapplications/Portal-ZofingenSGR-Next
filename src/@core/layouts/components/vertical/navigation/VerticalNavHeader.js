@@ -37,6 +37,30 @@ const LinkStyled = styled(Link)({
   textDecoration: "none",
 });
 
+const LogoWrapper = styled(Box)(({ theme }) => ({
+  width: "100%",
+  maxWidth: 170,
+  display: "flex",
+  justifyContent: "center",
+
+  "& img": {
+    width: "100%",
+    height: "auto",
+  },
+
+  [theme.breakpoints.down("lg")]: {
+    maxWidth: 160,
+  },
+
+  [theme.breakpoints.down("md")]: {
+    maxWidth: 140,
+  },
+
+  [theme.breakpoints.down("sm")]: {
+    maxWidth: 120,
+  },
+}));
+
 const VerticalNavHeader = (props) => {
   // ** Props
   const {
@@ -85,7 +109,7 @@ const VerticalNavHeader = (props) => {
         <LinkStyled href="/" sx={{ py: 3 }}>
           {navCollapsed && !navHover ? (
             settings.mode === "dark" ? (
-              <Box sx={{ width: 30, height: 30, position: "relative" }}>
+              <Box sx={{ width: "100%", display: "flex", justifyContent: "center" }}>
                 <Image
                   src={LOGOS.smallDark}
                   alt="Logo"
@@ -95,7 +119,7 @@ const VerticalNavHeader = (props) => {
                 />
               </Box>
             ) : (
-              <Box sx={{ width: 30, height: 30, position: "relative" }}>
+              <Box sx={{ width: "100%", display: "flex", justifyContent: "center" }}>
                 <Image
                   src={LOGOS.smallLight}
                   alt="Logo"
@@ -106,7 +130,8 @@ const VerticalNavHeader = (props) => {
               </Box>
             )
           ) : settings.mode === "dark" ? (
-            <Box sx={{ width: 175, height: 45, position: "relative" }}>
+            // <Box sx={{ width: "100%", display: "flex", justifyContent: "center" }}>
+            <LogoWrapper>
               <Image
                 src={LOGOS.fullDark}
                 alt="Logo"
@@ -114,9 +139,11 @@ const VerticalNavHeader = (props) => {
                 height={45}
                 priority
               />
-            </Box>
+            </LogoWrapper>
+            // </Box>
           ) : (
-            <Box sx={{ width: 175, height: 45, position: "relative" }}>
+            // <Box sx={{ width: "100%", display: "flex", justifyContent: "center" }}>
+            <LogoWrapper>
               <Image
                 src={LOGOS.fullLight}
                 alt="Logo"
@@ -124,7 +151,8 @@ const VerticalNavHeader = (props) => {
                 height={45}
                 priority
               />
-            </Box>
+            </LogoWrapper>
+            // </Box>
           )}
         </LinkStyled>
       )}

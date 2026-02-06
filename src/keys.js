@@ -24,7 +24,7 @@ const linkAlycHabilitadoDos = true
 const linkAlycDos = "https://www.google.com/"
 const textoLinkAlycDos = "Accede a nuestro portal alyc haciendo click"
 //CLIENTE Y VERSION
-const cliente = "EvolucionSGR"
+const cliente = "ZofingenSGR"
 const Version = "1.0.11"
 
 export { RecaptchaKey, UnidadDeNegocio, UrlApi, authMail, 

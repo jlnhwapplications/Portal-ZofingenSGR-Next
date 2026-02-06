@@ -97,7 +97,7 @@ const App = (props) => {
     <Provider store={store}>
       <CacheProvider value={emotionCache}>
         <Head>
-          <title>{`${themeConfig.templateName} - EvolucionSGR`}</title>
+          <title>{`${themeConfig.templateName} - Zofingen SGR`}</title>
           <meta
             name="description"
             content={`${themeConfig.templateName} – Web portal – implementado para la gestión de Socios`}
